@@ -1,3 +1,3 @@
 The master copy of the logo can be found in Google Drive at:
 
-`Fill Me In`
+`Weaveworks > Marketing > Logos, Design & Schwag > Logos`
