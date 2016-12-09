@@ -14,6 +14,10 @@ These variables are provided by the `weaveworks-ui-components` stylesheets and c
 ```sass
 $backgroundColor: $sand;
 $textColor: $gunpowder;
+
+body{
+ background-color: $backgroundColor;
+}
 ```
 
 
