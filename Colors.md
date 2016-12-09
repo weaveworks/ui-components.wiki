@@ -17,6 +17,7 @@ $backgroundColor: $sand;
 $textColor: $gunpowder;
 
 body{
+ color: $textColor;
  background-color: $backgroundColor;
 }
 ```
