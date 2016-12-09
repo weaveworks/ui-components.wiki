@@ -1,5 +1,5 @@
 ### Color Primitives
-The existing Weaveworks palette consists of these colors (names were generated using this site: http://chir.ag/projects/name-that-color).
+The existing Weaveworks palette consists of these colors:
 
 | Sass Variable | Hex        | Sample     |
 |-----------    |------------|------------|
@@ -24,3 +24,5 @@ body{
 
 
 Instructions on using stylesheets: https://github.com/weaveworks/ui-components#importing-styles
+
+Color names were generated using this site: http://chir.ag/projects/name-that-color.
